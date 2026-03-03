@@ -1,6 +1,6 @@
-public class Oopsbannerappjavac{
+public class OOPSBANNERAPP{
 	public static void main(String[]args){
-		System.out.println("OOPS");
+		System.out.println("checking uc1");
 		
 	}
 }
