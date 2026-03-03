@@ -1,6 +1,11 @@
-public class OOPSBANNERAPP{
-	public static void main(String[]args){
-		System.out.println("checking uc1");
-		
-	}
+public class Oopsbannerapp{
+	public class Oopsbannerapp{
+public static void main (String [] args) {
+	System.out.println("   *****   " + "   *****   " + " ******    " + "    *****   ");
+	System.out.println("  *     *  " + "  *     *  " + " *     *   " + "   *     *  ");
+	System.out.println(" *       * " + " *       * " + " *     *   " + "   *        ");
+	System.out.println(" *       * " + " *       * " + " ******    " + "    ******  ");
+	System.out.println("  *     *  " + "  *     *  " + " *         " + "          * ");
+    System.out.println("   *****   " + "   *****   " + " *         " + "    ******  ");	
+    }
 }
